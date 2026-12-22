@@ -15,4 +15,4 @@ Download page for Awesome Andy ACM, the free autoclicker and macro recorder from
 3. Upload the changed index.html, press **Verify**, then use **URL inspection → Request indexing**.
 
 ## Updating the app
-Replace the files in `downloads/` with new versions (keep the same file names) and change the version numbers in index.html.
+Replace `downloads/AwesomeAndyACM.exe` with the new version (keep the same file name) and change the version numbers in index.html.
